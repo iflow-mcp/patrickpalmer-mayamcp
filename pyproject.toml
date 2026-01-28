@@ -1,0 +1,16 @@
+[project]
+name = "iflow-mcp_patrickpalmer_mayamcp"
+version = "0.2.0"
+description = "Model Context Protocol (MCP) server implementation for Autodesk Maya"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp",
+]
+
+[project.scripts]
+maya-mcp = "maya_mcp_server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
